@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>سميره عطا - نظم معلومات</title>
+    <style>
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .card {
+            background-color: white;
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 600px;
+            border-radius: 15px;
+        }
+        h1 {
+            color: #0066cc;
+            font-size: 36px;
+            text-decoration: underline;
+        }
+        h2 {
+            color: #555;
+            font-size: 20px;
+        }
+        p {
+            color: #333;
+            font-size: 18px;
+        }
+        button {
+            background-color: #0066cc;
+            color: white;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>روان عطا</h1>
+        <h2>INFORMATION SYSTEMS STUDENT</h2>
+        <p>طالبة في نظم معلومات، مهتمة بتصميم صفحات الويب وتحسين تجربة المستخدم.</p>
+
+        <button onclick="sayhello()">اضغط هنا للترحيب</button>
+        <p id="welcome-msg"></p>
+
+        <button onclick="changeColor()">غيري لون الخلفية</button>
+
+        <br><br>
+        <input type="number" id="score" placeholder="ادخل الدرجة">
+        <button onclick="checkgrade()">اضغط للحصول على النتيجة</button>
+        <p id="result">النتيجة</p>
+
+        <button onclick="showHide()">إظهار / إخفاء قسم عني</button>
+
+        <div id="about">
+            <h3>عني</h3>
+            <p>أحب التكنولوجيا والتصميم، وأتعلم HTML و CSS و JavaScript.</p>
+        </div>
+    </div>
+
+    <script>
+        function sayhello() {
+            alert("أهلاً بيكي في صفحتي ياسميره  ❤️");
+            document.getElementById("welcome-msg").innerText = "نورتي صفحتي!";
+        }
+
+        function checkgrade() {
+            let deger = Number(document.getElementById("score").value);
+            if (deger >= 50) {
+                document.getElementById("result").innerText = "الطالب ناجح";
+            } else {
+                document.getElementById("result").innerText = "الطالب راسب";
+            }
+        }
+
+        function changeColor() {
+            document.body.style.backgroundColor = "#ffe0ec";
+        }
+
+        function showHide() {
+            var x = document.getElementById("about");
+            if (x.style.display === "none") {
+                x.style.display = "block";
+            } else {
+                x.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+  
+    
+    
+
+    
